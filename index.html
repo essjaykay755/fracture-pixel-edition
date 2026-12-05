@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FRACTURE — Between Two Worlds</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #08090f;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #game-canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      cursor: crosshair;
+    }
+    #boot-error {
+      display: none;
+      position: fixed;
+      inset: 0;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: #0b0d17;
+      color: #f4d98c;
+      font: 16px/1.6 monospace;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game-canvas" aria-label="FRACTURE — Between Two Worlds"></canvas>
+  <div id="boot-error" role="alert"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
